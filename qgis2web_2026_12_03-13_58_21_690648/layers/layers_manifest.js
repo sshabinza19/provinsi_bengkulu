@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"Bengkulu_4b732498_db2d_444f_94a7_72dbf76ba0c0","permalink":"001","dataHash":"sha256:c6f62ad852ff2dbbcb29752e74eb8dc348d675d0fdddae03e6c83be24c726b87","pbfHash":null,"pbfOptions":null,"outputKey":"Bengkulu_1"}]};
